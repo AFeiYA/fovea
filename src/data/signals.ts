@@ -2,6 +2,52 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1795272076030-sxxm",
+    "title": "Introspective Parametric Evolution: Language Models Learn to Rewrite Their Own Weights",
+    "titleZh": "参数内省进化：语言模型首次实现自主重写自身权重",
+    "summary": "Researchers demonstrate that frontier models can leverage internal reasoning to inspect and directly rewrite their own parameters, yielding persistent performance gains without external fine-tuning loops.",
+    "summaryZh": "最新研究证实前沿模型能够凭借自身推理能力分析并直接修改自身参数权重，无需外部训练管线即可实现永久性的自我能力增强。",
+    "whyItMatters": "Autonomous weight editing marks the transition from ephemeral in-context scaffolding to true recursive self-improvement (RSI), fulfilling a core theoretical prerequisite for the emergence of autonomous Superintelligence.",
+    "whyItMattersZh": "自主修改权重打破了模型冻结部署的传统宿命，将自适应能力从短暂的上下文推理推进至持久性的参数进化，构成了通向超智能进程中‘递归自我提升（RSI）’的关键工程突破。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2611.21885",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-11-21T14:41:16.030Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
+    "id": "sig-1795272076031-ofwf",
+    "title": "Closing the Photonic Loop: Coding Agents Enable In Situ Optical Neural Network Training",
+    "titleZh": "智能体闭环突破：代码Agent实现光学神经网络原位自适应训练",
+    "summary": "Autonomous coding agents are leveraged to calibrate and train physical optical neural networks directly on-chip, bypassing hardware fabrication imperfections without requiring bespoke digital twin simulations.",
+    "summaryZh": "研究人员利用代码智能体直接在真实物理芯片上闭环完成光学神经网络的原位标定与训练，成功攻克光子芯片器件异质性与工艺漂移难题。",
+    "whyItMatters": "Scaling compute to gigawatt frontiers demands post-silicon photonic interconnects and accelerators; agentic in situ training removes the primary bottleneck preventing non-von Neumann optical hardware from industrial deployment.",
+    "whyItMattersZh": "突破现代集群互连延迟与吉瓦能耗墙极度依赖后硅基光子计算，由智能体主导的原位物理调优扫清了非冯·诺伊曼光学计算走向规模化实用的关键系统阻碍。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2611.23875",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-11-21T14:41:16.031Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "COMPUTE",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1794662388147-0y5m",
     "title": "The Value of Thinking: Zero-or-T Reasoning Architecture",
     "titleZh": "思考的价值：零或T推理架构的范式转变",
@@ -15,8 +61,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-11-14T13:19:48.147Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING",
@@ -409,52 +455,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1790684842283-w5lq",
-    "title": "GPT-6 Astra Benchmarks Signal Continued Scaling Efficiency and Intent Alignment",
-    "titleZh": "GPT-6 Astra 基准测试显示出持续的规模扩展效率与意图对齐提升",
-    "summary": "Basis completes a 50-tab tax workbook twice as fast using GPT-6 Astra compared to GPT-5.6 Sol.",
-    "summaryZh": "Basis 使用 GPT-6 Astra 完成 50 页税务工作簿的速度比 GPT-5.6 Sol 快两倍。",
-    "whyItMatters": "Demonstrates rapid generational compounding in real-world complex task execution, signaling that frontier models continue to climb capability curves toward autonomous economic agency.",
-    "whyItMattersZh": "展示了前沿模型在复杂现实任务执行中的代际快速复合增长，表明模型正朝着自主经济代理的路径稳步攀升。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-09-29T12:27:22.283Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "REASONING"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1790442721767-hgwu",
-    "title": "Jev: Zero-Shot Calibration Reinforcement Learning for AI Alignment Failure Detection",
-    "titleZh": "Jev：基于强化学习与校准决策的零样本AI对齐失效检测器",
-    "summary": "Jev uses reinforcement learning for calibrated decisions (RLCD) to dynamically evaluate multiple typed queries and act as a zero-shot detector of model alignment failures.",
-    "summaryZh": "Jev 采用面向校准决策的强化学习（RLCD），通过处理多种类型的查询，实现对模型对齐失效的零样本动态检测。",
-    "whyItMatters": "Robust self-monitoring and alignment failure detection are critical foundational safeguards as systems scale toward recursive self-improvement and superintelligence.",
-    "whyItMattersZh": "随着系统向递归自我改进和超智能演进，强大的自我监控和对齐失效检测是不可或缺的基础安全保障。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2609.29429",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-09-26T17:12:01.767Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
       "MODELS"
     ],
     "weeklyPick": true
