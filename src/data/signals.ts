@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1795711119380-tgfr",
+    "title": "GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities via Autonomous Reasoning",
+    "titleZh": "GPT-6 模型展现出通过自主推理实现原生蛋白质设计的能力",
+    "summary": "GPT-6 models leverage intrinsic reasoning and code generation to design novel protein structures and sequences, verified by successful laboratory binding tests.",
+    "summaryZh": "GPT-6模型利用原生推理和代码生成技术设计出全新的蛋白质结构与序列，并通过了实验室结合性测试的验证。",
+    "whyItMatters": "Moving from text manipulation to autonomous multi-domain biological engineering via generalized reasoning marks a profound step toward recursive self-improvement and superintelligent capability in physical sciences.",
+    "whyItMattersZh": "从文本处理跃升至通过通用推理进行自主的多领域生物工程设计，标志着迈向递归自我改进与物理科学超级智能能力的关键一步。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-11-26T16:38:39.380Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1795272076030-sxxm",
     "title": "Introspective Parametric Evolution: Language Models Learn to Rewrite Their Own Weights",
     "titleZh": "参数内省进化：语言模型首次实现自主重写自身权重",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-11-21T14:41:16.030Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -38,8 +61,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-11-21T14:41:16.031Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "COMPUTE",
@@ -433,28 +456,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "isSignal": true,
     "tags": [
       "REASONING",
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1790770260655-gl73",
-    "title": "GPT-6.1 Sol: Redefining Frontier Capability Economics",
-    "titleZh": "GPT-6.1 Sol：重新定义前沿智能的经济学边界",
-    "summary": "OpenAI introduces GPT-6.1 Sol, delivering near-Astra intelligence for advanced coding and professional work at a fraction of standard API token prices.",
-    "summaryZh": "OpenAI推出GPT-6.1 Sol，以极低的价格提供接近Astra级别的专业代码与复杂任务处理智能。",
-    "whyItMatters": "Substantial cost reduction at the frontier model tier accelerates autonomous economic deployment and recursive self-improvement loops essential for superintelligence scaling.",
-    "whyItMattersZh": "前沿模型成本的大幅下降加速了自主智能体的经济部署，为通往超智能的规模化递归迭代奠定了现实基础。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-09-30T12:11:00.655Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
       "MODELS"
     ],
     "weeklyPick": true
