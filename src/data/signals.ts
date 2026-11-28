@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1795879324495-v2pa",
+    "title": "Damped Atomic Wave Integration Neurons: A Paradigm Shift Toward Continuous-Time Spatiotemporal SI Primitives",
+    "titleZh": "阻尼原子波积分神经元：迈向连续时间时空超智能底层架构的范式跃迁",
+    "summary": "DAWIN replaces standard discrete neural layers with a continuous-time primitive that natively couples spatial projection with elapsed physical time.",
+    "summaryZh": "DAWIN用连续时间 primitive 取代了传统的离散神经层，将空间投影与物理流逝时间进行内生耦合。",
+    "whyItMatters": "Superintelligence requires moving beyond discrete token generation into continuous, real-time physical world modeling; bridging spatial and temporal dynamics at the architectural primitive level is foundational for true autonomous agentic awareness.",
+    "whyItMattersZh": "超智能的发展必须超越离散标记生成，迈向连续的实时物理世界建模；在底层架构层面架起时空动态的桥梁，是实现真正自主代理感知的基础。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2611.30025",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-11-28T15:22:04.495Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1795711119380-tgfr",
     "title": "GPT-6 Models Demonstrate Intrinsic Protein-Design Capabilities via Autonomous Reasoning",
     "titleZh": "GPT-6 模型展现出通过自主推理实现原生蛋白质设计的能力",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-11-26T16:38:39.380Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -434,29 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "MODELS",
       "REASONING"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1790858816923-hv9m",
-    "title": "The Endless Exam: Benchmarking Beyond the Published Frontier",
-    "titleZh": "无尽的考试：超越已发表前沿的数学建构基准",
-    "summary": "A new benchmark introduces parameterized families of mathematical construction problems designed to test reasoning progress beyond existing publication frontiers.",
-    "summaryZh": "引入了一个跨越十四个参数化数学建构问题族的全新基准，用于测试超越现有已发表前沿的推理进展。",
-    "whyItMatters": "Validates autonomous generation of novel mathematical proofs and constructions, acting as a critical litmus test for self-improving superintelligent reasoning systems.",
-    "whyItMattersZh": "验证了新数学证明与建构的自主生成能力，是通往具备自我改进能力的超智能推理系统的关键试金石。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2609.24555",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-01T12:46:56.923Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
     ],
     "weeklyPick": true
   }
