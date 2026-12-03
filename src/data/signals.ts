@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1796280008510-i0eo",
+    "title": "The Structural Demand Shift Toward Frontier Intelligence",
+    "titleZh": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research details the expanding enterprise adoption patterns and functional utilization of frontier reasoning models across diverse roles.",
+    "summaryZh": "OpenAI 经济研究详细阐述了企业对前沿推理模型的不断扩展的应用模式及跨岗位的职能利用情况。",
+    "whyItMatters": "Validates the economic scaling laws and enterprise-grade demand pull, signaling that reasoning-capable models are transitioning from experimental tools to foundational capital assets driving autonomous labor substitution.",
+    "whyItMattersZh": "验证了经济规模法则与企业级需求拉动，标志着具备推理能力模型正从实验性工具转变为推动自主劳动力替代的基础资本资产。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-03T06:40:08.510Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "REASONING",
+      "MODELS"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1795879324495-v2pa",
     "title": "Damped Atomic Wave Integration Neurons: A Paradigm Shift Toward Continuous-Time Spatiotemporal SI Primitives",
     "titleZh": "阻尼原子波积分神经元：迈向连续时间时空超智能底层架构的范式跃迁",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-11-28T15:22:04.495Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -434,29 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "MODELS",
       "COMPUTE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1791208985024-izaf",
-    "title": "A Model Guide for the GPT-6 Family: Productionizing Dynamic Reasoning Scale",
-    "titleZh": "GPT-6家族模型指南：将动态推理规模推向生产化部署",
-    "summary": "OpenAI outlines the integration guidelines for the GPT-6 model family, focusing on tunable reasoning effort and multi-tool coordination.",
-    "summaryZh": "OpenAI发布GPT-6系列模型指南，重点探讨了可调节推理算力及多工具协同的生产级落地路径。",
-    "whyItMatters": "The shift toward customizable reasoning effort in frontier architectures like GPT-6 marks a critical transition from static token prediction to controllable, compute-intensive runtime reasoning, a core pillar of scaling Superintelligence.",
-    "whyItMattersZh": "以GPT-6为代表的前沿架构向可定制推理力度的转变，标志着从静态Token预测向可控、高算力运行时推理的关键跨越，是通往超智能的核心支柱。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-10-05T14:03:05.024Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "REASONING"
     ],
     "weeklyPick": true
   }
