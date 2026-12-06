@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1796571245168-0dj3",
+    "title": "OpenAI and Anthropic Issue Joint Warning on Cryptographic Fragility",
+    "titleZh": "OpenAI与Anthropic罕见联合发声：现有加密体系显露脆弱性，力促后量子防御迁移",
+    "summary": "In an unprecedented joint statement, OpenAI and Anthropic reported emerging weaknesses in widely deployed online cryptography and urged the rapid adoption of NIST post-quantum standards.",
+    "summaryZh": "OpenAI与Anthropic联合发布正式声明，披露当前互联网广泛使用的加密体系存在安全薄弱点，敦促加速向NIST后量子密码学标准迁移。",
+    "whyItMatters": "A coordinated disclosure by rival frontier labs signals that automated mathematical and cryptanalytic capabilities are beginning to test the cryptographic foundations of the global digital economy. This elevates frontier AI from a software tool to a macro-governance factor, enforcing sovereign-level transitions to post-quantum infrastructure before superintelligent cryptanalysis renders legacy security obsolete.",
+    "whyItMattersZh": "两大顶尖前沿实验室罕见联合发布安全预警，标志着AI高阶数学与密码分析能力已开始实质性逼近全球关键数字底座的安全边界。这一事态将前沿AI的演进从应用层直接推向主权级安全与治理议题，倒逼全球关键基础设施必须在超智能密码破译能力全面成型之前完成向后量子密码（PQC）的代际切换。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-06T15:34:05.168Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "GOVERNANCE",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1796280008510-i0eo",
     "title": "The Structural Demand Shift Toward Frontier Intelligence",
     "titleZh": "The demand for frontier intelligence",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-03T06:40:08.510Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING",
@@ -434,29 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "REASONING",
       "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1791291745081-5lnh",
-    "title": "Loop Flow Transformers: Scaling Compute via Recurrent Weight Sharing",
-    "titleZh": "循环流变压器（LiFT）：通过循环权重共享实现计算密度的指数级扩展",
-    "summary": "Introduces Loop Flow Transformers (LiFT), scaling model computation through repeated application of a shared DiT core trained with straight-path regression targets.",
-    "summaryZh": "引入了循环流变压器（LiFT），通过重复应用共享的DiT核心（以直线回归目标训练），实现模型计算密度的动态扩展。",
-    "whyItMatters": "Dynamic parameter reuse and recurrent compute expansion bypass traditional static inference limits, enabling high-intensity autonomous reasoning within bounded hardware footprints.",
-    "whyItMattersZh": "动态参数复用与循环计算扩展绕过了传统的静态推理限制，能够在有限的硬件占地内实现高强度的自主推理。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.05538",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-06T13:02:25.081Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "COMPUTE"
     ],
     "weeklyPick": true
   }
