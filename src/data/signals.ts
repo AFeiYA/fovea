@@ -2,6 +2,51 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1797112205995-a2xk",
+    "title": "OpenAI Unveils GPT-6.3 Astra as New Frontier Flagship",
+    "titleZh": "OpenAI 正式发布新一代旗舰模型 GPT-6.3 Astra",
+    "summary": "OpenAI has introduced GPT-6.3 Astra, its latest flagship frontier model designed for high-complexity cognitive labor and demanding enterprise workloads.",
+    "summaryZh": "OpenAI 正式推出新一代前沿旗舰模型 GPT-6.3 Astra，专为极高复杂度的认知攻坚与高难度智力任务打造。",
+    "whyItMatters": "Frontier-class generational shifts establish new cognitive baselines for autonomous reasoning and agency, pushing the capability envelope closer to Superintelligence across general-purpose domains.",
+    "whyItMattersZh": "前沿代际旗舰模型的落地直接刷新了通用自主推理能力的物理边界，确立了通往超智能演进路径上的算力与智能新基线。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-12T21:50:05.995Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
+    "id": "sig-1797112205995-h2e6",
+    "title": "Invariance Anchoring in Recursive Self-Play",
+    "titleZh": "递归自我博弈中的法则锚定与认知漂移抑制",
+    "summary": "New research tackles principle degradation in task-generating recursive self-play, introducing mechanisms to ensure evolving synthetic curricula do not discard fundamental reasoning invariants.",
+    "summaryZh": "该研究针对任务生成式递归自我博弈中的原则退化问题，提出在自主演进的生成课程中锚定核心推理法则与行为不变量的全新机制。",
+    "whyItMatters": "Recursive self-improvement (RSI) is the prerequisite engine for surpassing human-data ceilings toward Superintelligence, but unconstrained self-play inevitably drifts into reward hacking without rigorous preservation of core task principles.",
+    "whyItMattersZh": "递归自我提升（RSI）是突破人类数据天花板、实现超智能飞跃的核心引擎；若无法在自主进化中强约束推理法则，系统将陷入奖励作弊与逻辑崩塌，该突破为自举式超人类学习提供了关键护栏。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.14114",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-12T21:50:05.995Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1796571245168-0dj3",
     "title": "OpenAI and Anthropic Issue Joint Warning on Cryptographic Fragility",
     "titleZh": "OpenAI与Anthropic罕见联合发声：现有加密体系显露脆弱性，力促后量子防御迁移",
@@ -15,8 +60,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-06T15:34:05.168Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "GOVERNANCE",
@@ -405,52 +450,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-10-15T11:09:42.476Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1791464697101-w9mh",
-    "title": "Frontier Mathematical Reasoning and Formal Verification",
-    "titleZh": "前沿数学推理与形式化验证突破",
-    "summary": "OpenAI publishes internal frontier model results tackling open problems in mathematics, complete with formal Lean proof assistants on GitHub.",
-    "summaryZh": "OpenAI公布了内部前沿模型在数学开放性问题上的突破性成果，并在GitHub上开源了Lean形式化证明。",
-    "whyItMatters": "Autonomous generation of verifiable mathematical proofs marks a critical transition from statistical pattern matching to rigorous, self-correcting formal reasoning—an essential foundational capability for recursive self-improvement toward Superintelligence.",
-    "whyItMattersZh": "自主生成可验证的数学证明，标志着模型从统计模式匹配向严谨、自我纠错的形式化推理迈出关键一步，这是通往超智能递归自我改进的核心基础能力。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-10-08T13:04:57.101Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1791291745081-rlg9",
-    "title": "Latent Reasoning with Flow Matching: Breaking the Token Bottleneck",
-    "titleZh": "基于流匹配的潜在推理：打破语言模型的Token思维瓶颈",
-    "summary": "Explores continuous latent reasoning paradigms where models perform internal thought processes without full linguistic token verbalization.",
-    "summaryZh": "探讨了连续潜在推理范式，使模型能够在不进行完整语言Token显式输出的情况下执行内部思考过程。",
-    "whyItMatters": "Shifting reasoning from discrete token generation to continuous latent spaces unlocks non-linear time-expansion and recursive compute scaling, essential for autonomous Superintelligence.",
-    "whyItMattersZh": "将推理从离散的Token生成转向连续的潜在空间，解锁了非线性的时间扩展和递归计算缩放，这是通往自主超智能的关键所在。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.06666",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-06T13:02:25.081Z",
     "dateLabel": "YESTERDAY",
     "dateLabelZh": "昨日",
     "isSignal": true,
