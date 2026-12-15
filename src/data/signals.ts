@@ -2,6 +2,28 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1797296474458-ujku",
+    "title": "OpenAI Formally Draws Operational Boundary Against Autonomous Recursive Self-Improvement",
+    "titleZh": "OpenAI 确立超智能治理红线：主动规避完全自主递归自我改进",
+    "summary": "OpenAI establishes a foundational research doctrine to keep frontier AI progress under human comprehension, explicitly declaring it will avoid unconstrained recursive self-improvement.",
+    "summaryZh": "OpenAI 正式发布超智能演进阶段的研究指导纲领，明确将人类对系统的可理解性置于核心，并宣布不会寻求失控的完全自主递归自我改进（RSI）。",
+    "whyItMatters": "Autonomous recursive self-improvement is historically recognized as the primary catalyst for an uncontrollable intelligence explosion; a leading frontier lab formalizing an operational boundary against unconstrained RSI fundamentally redirects superintelligence trajectories toward interpretability-bounded and governance-enforced architectures.",
+    "whyItMattersZh": "自主递归自我改进（RSI）历来被理论界视为触发不可逆“智能爆炸”的核心机制；前沿领军机构首次将其列为主动规避的禁区，标志着超级智能的研发范式正从单向度的自主能力狂飙，实质性转向受人类理解力与硬性治理约束的新轨道。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-15T01:01:14.458Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "GOVERNANCE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1797112205995-a2xk",
     "title": "OpenAI Unveils GPT-6.3 Astra as New Frontier Flagship",
     "titleZh": "OpenAI 正式发布新一代旗舰模型 GPT-6.3 Astra",
@@ -15,8 +37,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-12T21:50:05.995Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -38,8 +60,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-12T21:50:05.995Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING"
@@ -433,29 +455,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "isSignal": true,
     "tags": [
       "REASONING"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1792062582476-bvkf",
-    "title": "SwarmRSI: Operationalizing Recursive Self-Improvement via Evolving Scientific Swarms",
-    "titleZh": "SwarmRSI：通过演化科学智能体集群将「递归自我改进」工程化",
-    "summary": "SwarmRSI introduces an architecture for recursive self-improvement in autonomous scientific discovery, coordinating agent swarms that iteratively cross-validate evidence, refine empirical hypotheses, and advance experimental capabilities.",
-    "summaryZh": "SwarmRSI 提出了面向自主科学发现的递归自我改进（RSI）框架，通过跨路径证据融合与演化智能体集群，实现科研实验能力的自主闭环迭代升级。",
-    "whyItMatters": "Recursive self-improvement (RSI) is the definitive catalyst for an intelligence explosion; operationalizing RSI within open-ended empirical research shifts superintelligence development from static human-supervised pretraining to autonomous scientific compounding.",
-    "whyItMattersZh": "递归自我改进（RSI）是触发智能爆炸的基石机制；将 RSI 从狭义的代码自优化推进至具备假设迭代与实证闭环的科学智能体演化，标志着系统正在突破静态人工训练瓶颈，迈向自主研发型超智能。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.20431",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-15T11:09:42.476Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
     ],
     "weeklyPick": true
   }
