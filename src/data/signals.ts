@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1797386670862-pijy",
+    "title": "Autonomous Weird Machine Synthesis: Frontier Models Breach Deterministic Exploit Engineering",
+    "titleZh": "动态怪异机自主编程：前沿模型击穿确定性网络武器化边界",
+    "summary": "OpenAI demonstrates GPT-6 Cyber leveraging dynamic weird machine programming to autonomously discover and turn subtle NGINX HTTP/2 flaws into reliable, deterministic exploits.",
+    "summaryZh": "OpenAI展示GPT-6 Cyber利用动态怪异机编程技术，将微弱的NGINX HTTP/2系统缺陷自主转化为高确定性的实战级漏洞利用载荷。",
+    "whyItMatters": "Frontier models mastering dynamic weird machine programming signifies that superintelligent systems can autonomously discover and chain unintended Turing-complete computation inside target software architectures, fundamentally destabilizing the cyber offense-defense equilibrium across global critical infrastructure.",
+    "whyItMattersZh": "前沿智能体掌握动态怪异机编程，意味着系统能够在受害软件的非预期状态空间内自主编排图灵完备的执行流，使原本极难复现的边缘漏洞转变为可确证的武器化攻击，根本性颠覆了全球关键数字基础设施的攻防不对称天平。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-16T02:04:30.862Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "GOVERNANCE",
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1797296474458-ujku",
     "title": "OpenAI Formally Draws Operational Boundary Against Autonomous Recursive Self-Improvement",
     "titleZh": "OpenAI 确立超智能治理红线：主动规避完全自主递归自我改进",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-15T01:01:14.458Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "GOVERNANCE"
@@ -433,28 +456,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "GOVERNANCE",
       "INFRASTRUCTURE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1792319914134-j4uf",
-    "title": "LeanPRM: Grounding Natural Language Process Supervision in Formal Proof Engines",
-    "titleZh": "LeanPRM：将自然语言过程监督锚定于形式化证明引擎",
-    "summary": "LeanPRM provides a scalable mechanism to generate step-level correctness labels directly from the Lean formal proof assistant, bypassing the human annotation bottleneck for training natural language Process Reward Models (PRMs).",
-    "summaryZh": "LeanPRM 通过 Lean 形式化定理证明器自动化生成逐步逻辑正确性标签，突破了训练自然语言过程奖励模型（PRM）依赖昂贵人工标注的核心瓶颈。",
-    "whyItMatters": "Unbounded reasoning time-expansion and recursive self-improvement are constrained by verification bottlenecks and reward hacking in open-ended natural language. Anchoring continuous process supervision to mathematically rigorous formal logic kernels enables verifiable, superhuman synthetic self-training without human oversight.",
-    "whyItMattersZh": "测试时推理时间扩展与递归自我提升的根本约束在于自然语言推理中的奖励黑客与验证瓶颈。将逐步过程监督锚定于形式化逻辑内核，为超人类数学发现与长程推理扩展构建了零人类干预、抗幻觉的确定性强化学习飞轮。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.17697",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-18T10:38:34.134Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING"
     ],
     "weeklyPick": true
   }
