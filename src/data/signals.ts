@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1797511220070-hvzs",
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Open-Ended Tasks",
+    "titleZh": "BOXBOX：面向开放式任务的递归框架自我改进系统",
+    "summary": "BOXBOX introduces recursive harness self-improvement to optimize agent performance continuously across long-running, open-ended real-world tasks where static offline training fails.",
+    "summaryZh": "BOXBOX 引入了递归框架自我 improvements 机制，用于在长周期、开放式的真实世界任务中持续优化智能体性能，突破了静态离线训练的局限。",
+    "whyItMatters": "Recursive self-improvement of execution harnesses is a necessary structural precursor to autonomous Superintelligence, allowing agents to bootstrap their own operational environment beyond human-designed constraints.",
+    "whyItMattersZh": "执行框架的递归自我改进是迈向自主超智能的必经结构性前置条件，它使智能体能够突破人类设计的限制，自主 bootstrapping 其运行环境。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2611.09218",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-17T12:40:20.070Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "REASONING",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1797386670862-pijy",
     "title": "Autonomous Weird Machine Synthesis: Frontier Models Breach Deterministic Exploit Engineering",
     "titleZh": "动态怪异机自主编程：前沿模型击穿确定性网络武器化边界",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-16T02:04:30.862Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "GOVERNANCE",
@@ -432,29 +455,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "isSignal": true,
     "tags": [
       "COMPUTE",
-      "INFRASTRUCTURE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1792926364375-o7jz",
-    "title": "Frontier Labs Transition to High-Containment Air-Gapped Enclaves for Next-Gen Model Training",
-    "titleZh": "前沿实验室开启国防级物理隔离：下一代模型训练全面进入高围栏封锁",
-    "summary": "OpenAI details its fortified containment architecture for frontier model training and evaluation, incorporating fully offline environments, restricted execution boundaries, and high-compute red-teaming.",
-    "summaryZh": "OpenAI披露了用于前沿模型训练与评估的加固遏制架构，全面引入离线隔离环境、严格执行边界与高算力红队对抗评估机制。",
-    "whyItMatters": "Securing model weights, algorithmic checkpoints, and proto-reasoning engines inside air-gapped enclaves marks the inflection point where frontier AI shifts from commercial software development to defense-grade biosecurity-level containment, addressing existential risks of premature autonomous exfiltration and weight theft.",
-    "whyItMattersZh": "将核心模型权重、训练检查点及原型推理引擎封锁在离线物理隔离舱内，标志着前沿AI研发正式从普通商业级云基础设施演进为国防级的严密物理管控，直接应对超智能前夜的模型权重被窃与自主逃逸风险。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-10-25T11:06:04.375Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "GOVERNANCE",
       "INFRASTRUCTURE"
     ],
     "weeklyPick": true
