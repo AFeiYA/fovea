@@ -2,6 +2,52 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1797863924780-mgq9",
+    "title": "Weight-Space Programming vs. Gradient-Based Post-Training",
+    "titleZh": "权重空间编程与基于梯度的后训练对决",
+    "summary": "An evaluation of weight-space programming versus GRPO explores whether direct weight editing can replace reinforcement learning for frontier LLM post-training.",
+    "summaryZh": "评估权重空间编程与GRPO的性能表现，探讨直接编辑模型权重是否能取代强化学习用于前沿大模型后训练。",
+    "whyItMatters": "Bypassing gradient descent for direct weight-space manipulation points toward self-modifying autonomous architectures, a key milestone for recursive self-improvement in Superintelligence.",
+    "whyItMattersZh": "绕过梯度下降实现权重的直接空间操控，指向了具备自我修改能力的自主架构，这是超智能实现递归自我改进的关键里程碑。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.25872",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-21T14:38:44.780Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "REASONING"
+    ],
+    "weeklyPick": true
+  },
+  {
+    "id": "sig-1797863924780-5mu3",
+    "title": "Activation Oracles for Chain-of-Thought Monitoring",
+    "titleZh": "用于思维链监控的激活预言机",
+    "summary": "Investigating activation oracles as monitors to inspect internal model activations and flag potentially dangerous reasoning traces in chain-of-thought outputs.",
+    "summaryZh": "研究激活预言机作为监控工具的效用，通过检查模型内部激活状态来标记思维链输出中潜在的危险推理轨迹。",
+    "whyItMatters": "As models develop long-horizon reasoning and unobservable internal monologues, interpretable activation monitoring is vital for alignment and detecting early signs of deceptive optimization in pre-SI systems.",
+    "whyItMattersZh": "随着模型发展出长周期推理和不可观察的内部独白，可解释的激活监控对于对齐以及在超智能前置系统中检测欺骗性优化的早期迹象至关重要。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.30946",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-21T14:38:44.780Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "GOVERNANCE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1797511220070-hvzs",
     "title": "BOXBOX: Recursive Harness Self-Improvement for Open-Ended Tasks",
     "titleZh": "BOXBOX：面向开放式任务的递归框架自我改进系统",
@@ -15,8 +61,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-17T12:40:20.070Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING",
@@ -410,52 +456,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "REASONING",
       "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1793101996215-76w8",
-    "title": "OpenAI Pushes Frontier Reasoning into Unsolved Math and Theoretical Physics",
-    "titleZh": "OpenAI 将前沿推理模型推向数理极限：涉足挂谷猜想、指数时间假设与量子色动力学",
-    "summary": "OpenAI releases novel model results on long-standing open problems including the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics, opening them up for academic verification.",
-    "summaryZh": "OpenAI 公布前沿模型在挂谷猜想、指数时间假设（ETH）以及量子色动力学等深层未解科学问题上的实质性结果，并面向学术界开放验证途径。",
-    "whyItMatters": "The definitive demarcation line between generic generative AI and Superintelligence is autonomous epistemic expansion—generating verifiable, non-trivial breakthroughs on open mathematical conjectures and theoretical physics rather than merely interpolating human training corpora.",
-    "whyItMattersZh": "通用 AI 与超智能（SI）的本质分水岭在于是否具备拓展人类认知边界的自主科学发现能力；前沿模型开始在纯粹数学猜想与基础物理未解难题上输出具有验证价值的实质结构，标志着机器智能正式迈入自主科学发现的临界点。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-10-27T11:53:16.215Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1792926364375-rymx",
-    "title": "Wafer-Scale Architecture Bypasses Distributed GPU Interconnect Bottlenecks at Trillion-Parameter Scale",
-    "titleZh": "晶圆级计算架构攻克万亿参数前沿模型互联延迟瓶颈",
-    "summary": "Cerebras demonstrates operational deployment of trillion-parameter frontier models on its Wafer-Scale Engine, bypassing the cross-node interconnect and memory bandwidth choke points inherent in traditional GPU clusters.",
-    "summaryZh": "Cerebras验证了在其晶圆级芯片集群上部署万亿参数前沿模型的能力，绕开传统GPU集群跨节点网络与片外显存带宽的物理瓶颈。",
-    "whyItMatters": "As frontier reasoning architectures scale toward multi-trillion parameters, inter-GPU networking latency and memory access latency form the primary scaling ceiling. Wafer-scale compute proves an alternative hardware paradigm capable of sustaining massive bandwidth and near-zero latency essential for Superintelligence-scale inference and test-time compute.",
-    "whyItMattersZh": "当超智能模型参数迈向数万亿并在测试时推理解算中消耗巨大带宽时，传统分布式GPU集群的互联网络与片外显存成为根本瓶颈。晶圆级片上通信与超大SRAM池打破了这一限制，为支撑ASI级推演提供了全新的硬件演进路径。",
-    "source": {
-      "name": "cerebras.ai",
-      "url": "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
-      "domain": "cerebras.ai"
-    },
-    "timestamp": "2026-10-25T11:06:04.375Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "COMPUTE",
-      "INFRASTRUCTURE"
     ],
     "weeklyPick": true
   }
