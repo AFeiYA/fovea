@@ -2,6 +2,28 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798119313079-1g5o",
+    "title": "Operationalizing Safety Cases: Hard Operational Gating for Frontier Training Runs",
+    "titleZh": "前沿训练启停硬闸门：OpenAI 全面推行安全论证（Safety Cases）准入框架",
+    "summary": "OpenAI formalizes its safety case methodology, establishing rigorous, evidence-based criteria across alignment, physical containment, and continuous surveillance to determine whether to initiate, continue, or abort frontier training runs.",
+    "summaryZh": "OpenAI 正式确立其前沿大模型安全论证框架，将对齐保障、隔离遏制与实时监控转化为具象证据链，作为前沿超大规模训练启动与中止的刚性决策闸门。",
+    "whyItMatters": "As compute scaling converges toward autonomous and self-exfiltrating frontier systems, post-hoc evaluations become obsolete. Implementing structured safety cases marks a critical paradigm shift in AI governance—establishing auditable evidentiary standards and verifiable kill-switches before catastrophic runaway training runs can materialize.",
+    "whyItMattersZh": "当前沿大模型算力逼近自主逃逸与高危行动能力阈值，事后补丁式安全测试已彻底失效。在训练流程前置并常态化推行安全论证（Safety Cases），意味着对超智能的管控从经验主义转向具备法律与工程约束力的硬遏制防线，为万卡/吉瓦级集群设立了不可绕过的物理与逻辑熔断机制。",
+    "source": {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "domain": "openai.com"
+    },
+    "timestamp": "2026-12-24T13:35:13.079Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "GOVERNANCE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1797863924780-mgq9",
     "title": "Weight-Space Programming vs. Gradient-Based Post-Training",
     "titleZh": "权重空间编程与基于梯度的后训练对决",
@@ -15,8 +37,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-21T14:38:44.780Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -38,8 +60,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-21T14:38:44.780Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -432,29 +454,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
-      "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1793190903985-c1gj",
-    "title": "Automated Theorem Proving via the Bitter Lesson",
-    "titleZh": "基于苦涩教训的自动定理证明突破",
-    "summary": "Investigating whether simple agentic loops can replace human-designed workflows in formal theorem proving following the bitter lesson of scaling.",
-    "summaryZh": "探讨在形式化定理证明中，是否可以通过简单的智能体循环替代人工设计的复杂工作流以遵循扩展的苦涩教训。",
-    "whyItMatters": "Advancing formal mathematical verification through autonomous agentic loops is a vital milestone for eliminating human bottlenecks in self-improving superintelligent reasoning architectures.",
-    "whyItMattersZh": "通过自主智能体循环推进形式化数学验证，是消除自改进超智能推理架构中人类瓶颈的关键里程碑。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.35962",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-28T12:35:03.985Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
       "MODELS"
     ],
     "weeklyPick": true
