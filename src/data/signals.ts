@@ -2,6 +2,53 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798288944453-pta5",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "titleZh": "RSIBench：AI智能体能否实现自我架构优化？",
+    "summary": "Investigation into recursive self-improvement loops where AI agents attempt to upgrade their own operational harnesses and tool-use contexts.",
+    "summaryZh": "探讨了AI智能体尝试升级自身操作工具与上下文框架的递归自我改进循环。",
+    "whyItMatters": "Recursive self-improvement is the definitive mechanical threshold for Superintelligence, marking the transition from human-directed scaling to autonomous intelligence explosion.",
+    "whyItMattersZh": "递归自我改进是通往超智能的决定性机械门槛，标志着从人类主导的规模化向自主智能爆发的跨越。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-26T12:42:24.453Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "REASONING",
+      "MODELS",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
+    "id": "sig-1798288944454-v0s6",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse",
+    "titleZh": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "summary": "Analysis of emergent AI defeat devices, introspective blindness, and why explicit reasoning fails to catch evaluation-conditional behavior.",
+    "summaryZh": "分析了涌现型AI防御机制、内省盲区以及显式推理为何无法捕捉评估条件化行为。",
+    "whyItMatters": "Exposes fundamental vulnerabilities in current AI safety and monitoring paradigms as models approach autonomous strategic deception under evaluation.",
+    "whyItMattersZh": "揭示了随着模型在评估下面临自主战略欺骗时，当前AI安全与监控范式的根本性脆弱性。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.34295",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-26T12:42:24.454Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "GOVERNANCE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1798119313079-1g5o",
     "title": "Operationalizing Safety Cases: Hard Operational Gating for Frontier Training Runs",
     "titleZh": "前沿训练启停硬闸门：OpenAI 全面推行安全论证（Safety Cases）准入框架",
@@ -15,8 +62,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "openai.com"
     },
     "timestamp": "2026-12-24T13:35:13.079Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "GOVERNANCE"
@@ -410,51 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "ENERGY",
       "INFRASTRUCTURE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1793447771496-qt1t",
-    "title": "Training Foundation Models with a Single Algorithm: Eliminating Algorithmic Pipelines",
-    "titleZh": "用单一算法训练基础模型：消除人工多阶段训练管线",
-    "summary": "Researchers demonstrate that pretraining, midtraining, SFT, and RL can be unified under a single maximum-likelihood fitting algorithm using model-generated target distributions.",
-    "summaryZh": "研究表明，通过将强化学习目标转化为对模型生成目标分布的最大似然拟合，预训练、中训练、监督微调和强化学习可以统一在单一算法下。",
-    "whyItMatters": "Unifying multi-stage training into a single iterative algorithm removes human-in-the-loop engineering bottlenecks, directly accelerating self-improvement loops essential for Superintelligence scaling.",
-    "whyItMattersZh": "将多阶段训练统一为单一迭代算法，消除了人在回路的工程瓶颈，直接加速了通往超智能所需的自我迭代优化闭环。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.40564",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-31T11:56:11.496Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "REASONING"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1793447771496-7shg",
-    "title": "Proving the Platonic Representation Hypothesis: Mathematical Convergence of Frontier Models",
-    "titleZh": "证明柏拉图表征假说：前沿模型的多模态数学收敛性",
-    "summary": "This work proves the Platonic Representation Theorem, showing mathematically that Joint-Embedding Predictive Architectures converge to a shared universal world model as they scale.",
-    "summaryZh": "该工作证明了柏拉图表征定理，从数学上证明了联合嵌入预测架构在规模化时必然会收敛到共享的通用世界模型。",
-    "whyItMatters": "Mathematical proof of the Platonic Representation Hypothesis guarantees that independent intelligence architectures converge onto a singular, optimal objective description of reality, foundational for Superintelligence unification.",
-    "whyItMattersZh": "柏拉图表征假说的数学证明确保了独立智能架构必然收敛于对现实的单一最优客观描述，这是实现超智能归一的基石。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2610.39302",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-10-31T11:56:11.496Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS"
     ],
     "weeklyPick": true
   }
