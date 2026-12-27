@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798376058834-fgj0",
+    "title": "PhysBarrier-WM: Structure-Preserving Online World Models for Contact-Rich Robotics",
+    "titleZh": "PhysBarrier-WM：面向接触丰富型机器人的保结构在线世界模型",
+    "summary": "Presents a three-layer control and safety-shield architecture integrating division-free polytope control barriers and structure-preserving online world models to mitigate GPU-parallel control failures.",
+    "summaryZh": "提出了一种融合无除法多面体控制障与保结构在线世界模型的的三层控制与安全防护架构，以解决GPU并行控制中的失效模式。",
+    "whyItMatters": "Advancing real-time, physically grounded world models is a critical prerequisite for autonomous agents to safely manipulate complex physical environments, a vital milestone toward embodied Superintelligence.",
+    "whyItMattersZh": "推进实时、具物理基础的世界模型，是实现智能体在复杂物理环境中安全操控的关键先决条件，也是迈向具身超智能的重要里程碑。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.41052",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-27T12:54:18.834Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1798288944453-pta5",
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "titleZh": "RSIBench：AI智能体能否实现自我架构优化？",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-26T12:42:24.453Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING",
@@ -39,8 +62,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-26T12:42:24.454Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -434,29 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "MODELS",
       "REASONING",
       "GOVERNANCE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1793714006030-oro2",
-    "title": "OpenAI Grid Protectors Program: The Gigawatt Energy Bottleneck for Superintelligence",
-    "titleZh": "OpenAI电网保护者计划：通往超智能的吉瓦级能源瓶颈",
-    "summary": "OpenAI launches the Grid Protectors Program to partner with utilities, addressing massive power and cooling constraints for future compute campuses.",
-    "summaryZh": "OpenAI推出“电网保护者计划”以合作各电力公司，着手解决未来超大规模计算园区所面临的庞大电力与冷却约束瓶颈。",
-    "whyItMatters": "Scaling toward Superintelligence is fundamentally gated by multi-gigawatt power availability; securing grid reliability and utility integration marks a vital infrastructure prerequisite for autonomous scaling.",
-    "whyItMattersZh": "通往超智能的规模化演进本质上受阻于多吉瓦级的电力供给能力；保障电网可靠性与电力设施整合，是迈向自主规模化的关键基础设施先决条件。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/grid-protectors-program",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-11-03T13:53:26.030Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "ENERGY",
-      "INFRASTRUCTURE"
     ],
     "weeklyPick": true
   }
