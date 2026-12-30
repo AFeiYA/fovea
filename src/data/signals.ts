@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798639108931-bnsw",
+    "title": "Think Long, Read Once: Uncovering the Context Bottleneck in Test-Time Reasoning Scaling",
+    "titleZh": "长思考难掩短视架构：测试期推理扩展面临输入端静态缓存瓶颈",
+    "summary": "Empirical evidence reveals that frontier reasoning models freeze their KV cache post-prefill and read context only once, suffering severe accuracy collapses in multi-hop tasks as context expands despite extended test-time compute.",
+    "summaryZh": "最新实证表明，前沿推理模型在预填充后固化KV Cache且仅对输入进行单次读取，即使投入大量测试期计算扩展思考链，也会在长上下文多跳推理中因上下文干扰而遭受严重的准确率崩塌。",
+    "whyItMatters": "Current System-2 reasoning scaling laws assume that throwing inference-time compute at problems can bypass context limits; this work exposes a structural flaw in the 'read once, think long' paradigm, proving that Superintelligence-grade cognitive architectures require dynamic, recurrent memory access rather than static linear prefilling.",
+    "whyItMattersZh": "当前业界普遍寄希望于通过测试期计算扩展（Test-Time Compute）突破复杂推理上限，但该研究揭示了'单次读取、被动思考'的基础架构缺陷：输出端的无限思考无法消除输入端冻结缓存带来的上下文干扰。这一发现表明，通往超智能的推理架构必须从静态线性预填充转向动态循环再检索与自适应记忆重写机制。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.46915",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-30T13:58:28.931Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "REASONING",
+      "MODELS"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1798376058834-fgj0",
     "title": "PhysBarrier-WM: Structure-Preserving Online World Models for Contact-Rich Robotics",
     "titleZh": "PhysBarrier-WM：面向接触丰富型机器人的保结构在线世界模型",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-27T12:54:18.834Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -433,30 +456,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "MODELS",
       "REASONING"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1794055431076-2p7u",
-    "title": "GPT-6 Cyber: Frontier Cybersecurity Agents and Dual-Use Alignment Limits",
-    "titleZh": "GPT-6 Cyber：前沿网络安全智能体与军民两用对齐边界",
-    "summary": "OpenAI introduces GPT-6 Cyber, a specialized cybersecurity model capable of discovering complex exploitable vulnerabilities while operating under strict authorization constraints.",
-    "summaryZh": "OpenAI推出GPT-6 Cyber网络安全模型，具备自主发现复杂漏洞并开发修复方案的能力，同时在授权范围内保持严格的安全对齐。",
-    "whyItMatters": "Autonomous vulnerability discovery by advanced systems marks a critical turning point toward recursive self-improvement and automated offensive/defensive capabilities, which are core milestones in the emergence of Superintelligence.",
-    "whyItMattersZh": "高级系统实现的自主漏洞挖掘，是通往递归自我改进和自动化攻防能力的关键转折点，这是超智能涌现的核心里程碑。",
-    "source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "domain": "openai.com"
-    },
-    "timestamp": "2026-11-07T12:43:51.077Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "REASONING",
-      "GOVERNANCE"
     ],
     "weeklyPick": true
   }
