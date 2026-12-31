@@ -2,6 +2,29 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798725989890-hp0f",
+    "title": "Weight-Space Programming as Compilation",
+    "titleZh": "权重空间编程即编译：绕过黑盒迭代的确定性神经架构操纵",
+    "summary": "The introduction of wsp-compiler shifts neural network weight manipulation from opaque, iterative LLM rollouts to a deterministic, open-source compilation framework.",
+    "summaryZh": "wsp-compiler的推出将神经网络权重的操作从不透明、反复试错的大模型交互转变为确定性的开源编译框架。",
+    "whyItMatters": "Directly editing and programming neural network weights via deterministic compilation bypasses the scaling walls of inference-time search, laying the groundwork for self-modifying, self-compiling Superintelligence architectures.",
+    "whyItMattersZh": "通过确定性编译直接编辑和编程神经网络权重，绕过了推理时搜索的扩展墙，为具备自我修改和自我编译能力的超智能架构奠定了基础。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.46094",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2026-12-31T14:06:29.890Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "MODELS",
+      "INFRASTRUCTURE"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1798639108931-bnsw",
     "title": "Think Long, Read Once: Uncovering the Context Bottleneck in Test-Time Reasoning Scaling",
     "titleZh": "长思考难掩短视架构：测试期推理扩展面临输入端静态缓存瓶颈",
@@ -15,8 +38,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-30T13:58:28.931Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "REASONING",
@@ -433,29 +456,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "REASONING",
       "MODELS"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1794405965983-8zj0",
-    "title": "Sparsity Breakthrough: Zeroing <0.05% Weights Matches Full Fine-Tuning",
-    "titleZh": "稀疏性突破：仅修剪不到0.05%的权重即可媲美全量微调",
-    "summary": "Deleting fewer than 0.05% of a pretrained LLM's weights matches full fine-tuning across verification, SFT, and distillation regimes.",
-    "summaryZh": "研究发现，在强化学习、监督微调和蒸馏等后训练阶段，仅将预训练大模型中不到0.05%的权重清零即可达到全量微调的效果。",
-    "whyItMatters": "Demonstrates that post-training capability acquisition operates on extremely sparse structural levers, fundamentally altering how we optimize and scale cognitive architectures toward Superintelligence.",
-    "whyItMattersZh": "这证明了后训练能力的获得依赖于极度稀疏的结构杠杆，从根本上改变了我们向超智能扩展和优化认知架构的方式。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2611.10866",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-11-11T14:06:05.983Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "MODELS",
-      "REASONING"
     ],
     "weeklyPick": true
   }
