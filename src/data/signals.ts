@@ -2,6 +2,30 @@ import { SignalItem } from "@/types/signal";
 
 export const INITIAL_SIGNALS: SignalItem[] = [
   {
+    "id": "sig-1798895867276-8tah",
+    "title": "MetaEnv: Adapting the World for Agentic Superintelligence",
+    "titleZh": "MetaEnv：将物理与数字世界改造成适应智能体的新生态",
+    "summary": "MetaEnv introduces Agentic World Optimization, shifting the paradigm from making agents fit the human world to adapting the world to natively support AI agents.",
+    "summaryZh": "MetaEnv 提出了智能体世界优化范式，将过去“让AI适应人类世界”的逻辑颠覆为“改造环境以原生支持AI智能体”。",
+    "whyItMatters": "Transitioning from human-centric to agent-centric infrastructure is a foundational prerequisite for autonomous Superintelligence scale, bypassing legacy ergonomic constraints.",
+    "whyItMattersZh": "从“以人类为中心”向“以智能体为中心”的基建跃迁，是突破自主超智能扩展瓶颈、消除传统工效学束缚的根本前提。",
+    "source": {
+      "name": "arXiv / HuggingFace",
+      "url": "https://arxiv.org/abs/2612.39189",
+      "domain": "arxiv.org"
+    },
+    "timestamp": "2027-01-02T13:17:47.276Z",
+    "dateLabel": "TODAY",
+    "dateLabelZh": "今日",
+    "isSignal": true,
+    "tags": [
+      "INFRASTRUCTURE",
+      "GOVERNANCE",
+      "MODELS"
+    ],
+    "weeklyPick": true
+  },
+  {
     "id": "sig-1798725989890-hp0f",
     "title": "Weight-Space Programming as Compilation",
     "titleZh": "权重空间编程即编译：绕过黑盒迭代的确定性神经架构操纵",
@@ -15,8 +39,8 @@ export const INITIAL_SIGNALS: SignalItem[] = [
       "domain": "arxiv.org"
     },
     "timestamp": "2026-12-31T14:06:29.890Z",
-    "dateLabel": "TODAY",
-    "dateLabelZh": "今日",
+    "dateLabel": "YESTERDAY",
+    "dateLabelZh": "昨日",
     "isSignal": true,
     "tags": [
       "MODELS",
@@ -433,29 +457,6 @@ export const INITIAL_SIGNALS: SignalItem[] = [
     "tags": [
       "COMPUTE",
       "INFRASTRUCTURE"
-    ],
-    "weeklyPick": true
-  },
-  {
-    "id": "sig-1794662388147-0y5m",
-    "title": "The Value of Thinking: Zero-or-T Reasoning Architecture",
-    "titleZh": "思考的价值：零或T推理架构的范式转变",
-    "summary": "Explores a zero-or-T thinking paradigm where a model either answers from implicit thinking within a single forward pass without generating extra tokens or executes full explicit reasoning.",
-    "summaryZh": "探索了“零或T”思考范式，模型要么通过单次前向传递中的隐式思考直接回答而不生成额外Token，要么执行显式推理。",
-    "whyItMatters": "Moving beyond token-by-token explicit reasoning to dynamic zero-shot implicit reasoning alters inference-time compute scaling laws, a critical pillar for scalable Superintelligence.",
-    "whyItMattersZh": "超越逐字显式推理走向动态零样本隐式推理，改变了推理时计算扩展定律，这是实现可扩展超智能的关键支柱。",
-    "source": {
-      "name": "arXiv / HuggingFace",
-      "url": "https://arxiv.org/abs/2611.16961",
-      "domain": "arxiv.org"
-    },
-    "timestamp": "2026-11-14T13:19:48.147Z",
-    "dateLabel": "YESTERDAY",
-    "dateLabelZh": "昨日",
-    "isSignal": true,
-    "tags": [
-      "REASONING",
-      "MODELS"
     ],
     "weeklyPick": true
   }
